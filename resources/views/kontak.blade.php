@@ -4,7 +4,7 @@
 
 @section('content')
     <h1>Hubungi Kami</h1>
-    <p>WhatsApp: 0812-0000-0000</p>
+    <p>WhatsApp: 0812-5432-7899</p>
     <p>Email: warung123@gmail.com<P>
 
     <x-notifikasi tipe="success" pesan="Pesanan berhasil dicatat." />
