@@ -22,8 +22,8 @@ Route::view('/tentang', 'tentang')->name('tentang');
 
 Route::get('/profil', function () {
     $data = [
-        'nama' => 'Mas Lukman',
-        'warung' => 'Warung Digital Mas Lukman',
+        'nama' => 'Omm Sabiq',
+        'warung' => 'Warung Digital Omm Sabiq',
         'buka' => true,
         'jamBuka' => '07.00 - 21.00',
     ];
